@@ -21,3 +21,7 @@
 
 [functions."dispatch-queue"]
   schedule = "*/2 * * * *"
+
+[context.deploy-preview]
+  command = "node scripts/build-hostinger-preview.mjs"
+  functions = "netlify/hostinger-preview-empty"
